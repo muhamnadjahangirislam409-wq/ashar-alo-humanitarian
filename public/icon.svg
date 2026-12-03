@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="lightRay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <!-- Background Badge -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  
+  <!-- Subtle Outer Border Ring -->
+  <rect x="16" y="16" width="480" height="480" rx="112" stroke="#34d399" stroke-opacity="0.3" stroke-width="6" />
+
+  <!-- Radiating Sun of Hope -->
+  <circle cx="256" cy="200" r="72" fill="url(#sunGrad)" />
+  
+  <!-- Sun Rays -->
+  <path d="M256 90 L256 50 M256 310 L256 350" stroke="#fbbf24" stroke-width="12" stroke-linecap="round" />
+  <path d="M146 200 L106 200 M366 200 L406 200" stroke="#fbbf24" stroke-width="12" stroke-linecap="round" />
+  <path d="M178 122 L150 94 M334 278 L362 306" stroke="#fbbf24" stroke-width="12" stroke-linecap="round" />
+  <path d="M334 122 L362 94 M178 278 L150 306" stroke="#fbbf24" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Tender Caring Hands Silhouette (Embracing the Light) -->
+  <path d="M136 390 C 150 330, 200 300, 256 320 C 312 300, 362 330, 376 390 C 340 430, 172 430, 136 390 Z" fill="#ecfdf5" fill-opacity="0.95" />
+  <path d="M190 380 C 210 350, 240 335, 256 345 C 272 335, 302 350, 322 380 C 290 405, 222 405, 190 380 Z" fill="#10b981" />
+
+  <!-- Heart / Sprout at Center -->
+  <path d="M256 250 C 250 236, 230 234, 224 248 C 216 266, 240 286, 256 300 C 272 286, 296 266, 288 248 C 282 234, 262 236, 256 250 Z" fill="#ef4444" />
+</svg>

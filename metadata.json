@@ -1,0 +1,6 @@
+{
+  "name": "আশার আলো মানবিক ফাউন্ডেশন (Ashar Alo Humanitarian Foundation)",
+  "description": "আশার আলো মানবিক ফাউন্ডেশনের অফিসিয়াল ওয়েব ও অ্যাপ প্ল্যাটফর্ম — মানবিক সেবা, স্বচ্ছ অনুদান যাচাই, অডিট রিপোর্ট ও কেন্দ্রীয় ডেটাবেস ব্যবস্থাপনা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
