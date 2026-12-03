@@ -177,9 +177,7 @@ export default function App() {
                 <HeroSection
                   lang={lang}
                   state={dbState}
-                  onOpenDonate={handleOpenDonate}
                   onNavigate={handleNavigate}
-                  onOpenZakat={() => setIsZakatOpen(true)}
                   onOpenAidTracking={() => {
                     setTrackingToken('');
                     setIsAidTrackingOpen(true);
@@ -190,11 +188,6 @@ export default function App() {
                   }}
                 />
 
-                <ManualVerificationBanner
-                  lang={lang}
-                  onOpenDonate={() => handleOpenDonate()}
-                />
-
                 <HomeQuickNavCards
                   lang={lang}
                   state={dbState}
@@ -202,8 +195,6 @@ export default function App() {
                     setActiveTab(tab);
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
-                  onOpenDonate={(camp) => handleOpenDonate(camp)}
-                  onOpenZakat={() => setIsZakatOpen(true)}
                   onOpenAidTracking={() => {
                     setTrackingToken('');
                     setIsAidTrackingOpen(true);
@@ -311,6 +302,11 @@ export default function App() {
                   state={dbState}
                   lang={lang}
                   onViewReceipt={handleViewReceipt}
+                />
+
+                <ManualVerificationBanner
+                  lang={lang}
+                  onOpenDonate={() => handleOpenDonate()}
                 />
 
                 <TabFooterNav
@@ -478,11 +474,13 @@ export default function App() {
         onNavigate={handleNavigate}
       />
 
-      {/* Floating Donation Button */}
-      <FloatingDonateButton
-        onOpenDonate={() => handleOpenDonate()}
-        lang={lang}
-      />
+      {/* Floating Donation Button (Shown outside Home tab to keep Home non-financial) */}
+      {activeTab !== 'home' && (
+        <FloatingDonateButton
+          onOpenDonate={() => handleOpenDonate()}
+          lang={lang}
+        />
+      )}
 
       {/* Modals */}
       <DonationFormModal

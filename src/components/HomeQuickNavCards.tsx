@@ -1,9 +1,8 @@
 import React from 'react';
 import { TabKey } from './MainTabBar';
-import { Language, CentralDatabaseState, Campaign } from '../types';
+import { Language, CentralDatabaseState } from '../types';
 import {
   ArrowRight,
-  Calculator,
   Search,
   Award
 } from 'lucide-react';
@@ -12,8 +11,6 @@ interface HomeQuickNavCardsProps {
   lang: Language;
   state: CentralDatabaseState;
   onNavigateTab: (tab: TabKey) => void;
-  onOpenDonate?: (campaign?: Campaign) => void;
-  onOpenZakat: () => void;
   onOpenAidTracking: () => void;
   onOpenVolunteerCard: () => void;
 }
@@ -22,24 +19,21 @@ export const HomeQuickNavCards: React.FC<HomeQuickNavCardsProps> = ({
   lang,
   state,
   onNavigateTab,
-  onOpenDonate,
-  onOpenZakat,
   onOpenAidTracking,
   onOpenVolunteerCard
 }) => {
   const activeCampaignsCount = state.campaigns.filter((c) => c.status === 'active' || c.status === 'urgent').length;
-  const approvedDonationsCount = state.donations.filter((d) => d.status === 'approved').length;
   const volunteerCount = state.volunteers.length;
 
   const cards = [
     {
       index: '01',
       tab: 'campaigns' as TabKey,
-      meta: lang === 'bn' ? `${activeCampaignsCount}টি সক্রিয় তহবিল` : `${activeCampaignsCount} Active Funds`,
-      titleBn: 'চলমান ত্রাণ ও প্রকল্পসমূহ',
-      titleEn: 'Active Relief Campaigns',
-      descBn: 'শীতবস্ত্র বিতরণ, এতিমদের পুষ্টি এবং চিকিৎসা সহায়তা তহবিলে সরাসরি অংশ নিন।',
-      descEn: 'Support winter relief, orphan sustenance, and critical medical funds.'
+      meta: lang === 'bn' ? `${activeCampaignsCount}টি চলমান কর্মসূচি` : `${activeCampaignsCount} Active Programs`,
+      titleBn: 'চলমান মানবিক প্রকল্পসমূহ',
+      titleEn: 'Active Humanitarian Projects',
+      descBn: 'শীতবস্ত্র বিতরণ, এতিম শিশুদের শিক্ষা এবং বিনামূল্যে চিকিৎসা সহায়তা কর্মসূচির বিস্তারিত।',
+      descEn: 'Explore winter warmth, orphan education, and free rural healthcare programs.'
     },
     {
       index: '02',
@@ -47,44 +41,44 @@ export const HomeQuickNavCards: React.FC<HomeQuickNavCardsProps> = ({
       meta: lang === 'bn' ? 'প্রত্যক্ষ মাঠ-চিত্র' : 'Field Documentation',
       titleBn: 'মাঠপর্যায়ে বাস্তবায়ন ও ছবি',
       titleEn: 'Field Gallery & Updates',
-      descBn: 'কুড়িগ্রাম, সিলেট ও উত্তরবঙ্গে ত্রাণ হস্তান্তরের বাস্তব চিত্র ও সুবিধাভোগীদের তালিকা।',
-      descEn: 'Real distribution photos and beneficiary records across flood and cold zones.'
+      descBn: 'কুড়িগ্রাম, সিলেট ও উত্তরবঙ্গে ত্রাণ হস্তান্তরের বাস্তব চিত্র ও সুবিধাভোগীদের তথ্য।',
+      descEn: 'Real distribution photos and beneficiary updates across flood and cold zones.'
     },
     {
       index: '03',
-      tab: 'transparency' as TabKey,
-      meta: lang === 'bn' ? '১০০% প্রকাশ্য অডিট' : 'Publicly Audited',
-      titleBn: 'ক্যাশ লেজার ও আর্থিক হিসাব',
-      titleEn: 'Public Cash Ledger & Audit',
-      descBn: 'প্রতিটি টাকা প্রাপ্তি ও খরচের ভাউচারসহ প্রকাশ্য অডিট খতিয়ান।',
-      descEn: 'Detailed voucher-backed records of every donation received and disbursed.'
-    },
-    {
-      index: '04',
-      tab: 'verify-receipt' as TabKey,
-      meta: lang === 'bn' ? `${approvedDonationsCount}টি অনুমোদিত রশিদ` : `${approvedDonationsCount} Verified Receipts`,
-      titleBn: 'রশিদ ও অনুদান যাচাই',
-      titleEn: 'Receipt & Donation Verification',
-      descBn: 'TrxID বা প্রেরকের ফোন নম্বর দিয়ে তাৎক্ষণিক ডিজিটাল রশিদ যাচাই ও ডাউনলোড করুন।',
-      descEn: 'Lookup official sealed donation receipt by Transaction ID or phone number.'
-    },
-    {
-      index: '05',
       tab: 'aid-apply' as TabKey,
       meta: lang === 'bn' ? 'অনলাইন আবেদন' : 'Direct Application',
       titleBn: 'জরুরি মানবিক সহায়তার আবেদন',
       titleEn: 'Request Humanitarian Aid',
-      descBn: 'প্রান্তিক অসহায়দের জন্য চিকিৎসা ব্যয় বা জরুরি খাদ্য সহায়তার জন্য আবেদন করুন।',
-      descEn: 'Apply for critical medical help, emergency rations, or orphan sponsorship.'
+      descBn: 'প্রান্তিক অসহায় মানুষের জরুরি চিকিৎসা বা খাদ্য সহায়তার জন্য সরাসরি আবেদন করুন।',
+      descEn: 'Apply for critical medical help, emergency rations, or disaster relief.'
     },
     {
-      index: '06',
+      index: '04',
       tab: 'volunteer' as TabKey,
       meta: lang === 'bn' ? `${volunteerCount}জন নিবন্ধিত সদস্য` : `${volunteerCount} Verified Members`,
       titleBn: 'স্বেচ্ছাসেবক দল ও ডিজিটাল আইডি',
       titleEn: 'Volunteer Team & Official ID',
       descBn: 'আমাদের মাঠপর্যায়ের মানবিক পরিবারে যুক্ত হোন ও অফিসিয়াল আইডি কার্ড সংগ্রহ করুন।',
       descEn: 'Join our frontline humanitarian team and generate verified digital ID card.'
+    },
+    {
+      index: '05',
+      tab: 'leadership' as TabKey,
+      meta: lang === 'bn' ? 'কার্যনির্বাহী পরিষদ' : 'Executive Governance',
+      titleBn: 'পরিচালনা পরিষদ ও উপদেষ্টা মণ্ডলী',
+      titleEn: 'Leadership & Advisory Council',
+      descBn: 'প্রতিষ্ঠাতা সভাপতি ও চেয়ারম্যানসহ ফাউন্ডেশনের নির্বাহী সদস্য ও আইনি নিবন্ধন পরিচিতি।',
+      descEn: 'Meet our Founder President & Chairman, executive board, and legal charter.'
+    },
+    {
+      index: '06',
+      tab: 'transparency' as TabKey,
+      meta: lang === 'bn' ? 'স্বতন্ত্র বিভাগ' : 'Dedicated Portal',
+      titleBn: 'প্রাতিষ্ঠানিক স্বচ্ছতা ও রশিদ',
+      titleEn: 'Institutional Audit & Records',
+      descBn: 'অর্থনৈতিক বিবরণী, রশিদ যাচাই ও বার্ষিক অডিট সংক্রান্ত আলাদা বিভাগে প্রবেশ করুন।',
+      descEn: 'Open dedicated section for public audit records and verification lookups.'
     }
   ];
 
@@ -108,16 +102,16 @@ export const HomeQuickNavCards: React.FC<HomeQuickNavCardsProps> = ({
 
   return (
     <>
-      {/* 1. Featured Active Humanitarian Appeals on Home */}
+      {/* 1. Featured Active Humanitarian Programs on Home (Non-Financial) */}
       <section className="py-14 sm:py-16 bg-white border-b border-stone-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-5 border-b border-stone-200">
             <div>
               <span className="text-[11px] uppercase tracking-[0.16em] text-[#9A3412] font-bold block mb-1.5">
-                {lang === 'bn' ? 'অগ্রাধিকারমূলক আপিল' : 'Priority Humanitarian Appeals'}
+                {lang === 'bn' ? 'অগ্রাধিকারমূলক কর্মসূচি' : 'Priority Humanitarian Programs'}
               </span>
               <h2 className="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#1A1917] tracking-tight">
-                {lang === 'bn' ? 'চলমান জরুরি প্রকল্পসমূহ' : 'Active Emergency & Relief Funds'}
+                {lang === 'bn' ? 'চলমান মানবিক ও ত্রাণ কার্যক্রমসমূহ' : 'Active Humanitarian & Relief Initiatives'}
               </h2>
             </div>
 
@@ -128,75 +122,64 @@ export const HomeQuickNavCards: React.FC<HomeQuickNavCardsProps> = ({
               }}
               className="self-start md:self-auto inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#0F3D2E] hover:underline cursor-pointer"
             >
-              <span>{lang === 'bn' ? 'সকল প্রকল্প বিস্তারিত দেখুন' : 'View All Campaigns'}</span>
+              <span>{lang === 'bn' ? 'সকল প্রকল্প বিস্তারিত দেখুন' : 'View All Programs'}</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
-            {state.campaigns.slice(0, 3).map((camp) => {
-              const percent = Math.min(100, Math.round((camp.raisedAmount / camp.goalAmount) * 100));
-              return (
-                <article
-                  key={camp.id}
-                  className="bg-[#FAF8F4] border border-stone-300 rounded-sm overflow-hidden flex flex-col justify-between hover:border-[#0F3D2E] transition-colors"
-                >
-                  <div>
-                    <div className="aspect-4/3 w-full overflow-hidden bg-stone-200 border-b border-stone-200">
-                      <img
-                        src={camp.imageUrl}
-                        alt={camp.title[lang]}
-                        className="w-full h-full object-cover"
-                        referrerPolicy="no-referrer"
-                      />
-                    </div>
-
-                    <div className="p-5 sm:p-6">
-                      <div className="flex items-center gap-2 text-[11px] font-mono-num uppercase tracking-wider mb-2">
-                        <span className={camp.urgencyLevel === 'high' ? 'text-[#9A3412] font-bold' : 'text-[#0F3D2E] font-bold'}>
-                          {camp.urgencyLevel === 'high'
-                            ? (lang === 'bn' ? 'জরুরি আপিল' : 'Urgent Appeal')
-                            : (lang === 'bn' ? 'চলমান তহবিল' : 'Active Fund')}
-                        </span>
-                        <span className="text-stone-400">·</span>
-                        <span className="text-stone-600">
-                          {camp.beneficiariesImpacted} {lang === 'bn' ? 'উপকৃত' : 'impacted'}
-                        </span>
-                      </div>
-
-                      <h3 className="font-serif-editorial text-lg font-bold text-[#1A1917] leading-snug mb-2">
-                        {camp.title[lang]}
-                      </h3>
-
-                      <p className="text-xs sm:text-sm text-stone-600 line-clamp-2 leading-relaxed mb-5">
-                        {camp.description[lang]}
-                      </p>
-
-                      <div className="space-y-1.5 pt-3 border-t border-stone-200">
-                        <div className="flex justify-between text-xs font-mono-num">
-                          <span className="font-bold text-[#0F3D2E]">৳{camp.raisedAmount.toLocaleString()}</span>
-                          <span className="text-stone-500">
-                            {lang === 'bn' ? 'লক্ষ্য:' : 'Goal:'} ৳{camp.goalAmount.toLocaleString()}
-                          </span>
-                        </div>
-                        <div className="w-full h-1.5 bg-stone-200 overflow-hidden">
-                          <div className="h-full bg-[#0F3D2E]" style={{ width: `${percent}%` }} />
-                        </div>
-                      </div>
-                    </div>
+            {state.campaigns.slice(0, 3).map((camp) => (
+              <article
+                key={camp.id}
+                className="bg-[#FAF8F4] border border-stone-300 rounded-sm overflow-hidden flex flex-col justify-between hover:border-[#0F3D2E] transition-colors"
+              >
+                <div>
+                  <div className="aspect-4/3 w-full overflow-hidden bg-stone-200 border-b border-stone-200">
+                    <img
+                      src={camp.imageUrl}
+                      alt={camp.title[lang]}
+                      className="w-full h-full object-cover"
+                      referrerPolicy="no-referrer"
+                    />
                   </div>
 
-                  <div className="px-5 sm:px-6 pb-5">
-                    <button
-                      onClick={() => (onOpenDonate ? onOpenDonate(camp) : onNavigateTab('campaigns'))}
-                      className="w-full py-2.5 bg-[#0F3D2E] hover:bg-[#09291E] text-white font-semibold text-xs sm:text-sm rounded-sm transition-colors cursor-pointer"
-                    >
-                      {lang === 'bn' ? 'এই তহবিলে সহায়তা করুন' : 'Support This Fund'}
-                    </button>
+                  <div className="p-5 sm:p-6">
+                    <div className="flex items-center gap-2 text-[11px] font-mono-num uppercase tracking-wider mb-2">
+                      <span className={camp.urgencyLevel === 'high' ? 'text-[#9A3412] font-bold' : 'text-[#0F3D2E] font-bold'}>
+                        {camp.urgencyLevel === 'high'
+                          ? (lang === 'bn' ? 'জরুরি কার্যক্রম' : 'Urgent Response')
+                          : (lang === 'bn' ? 'চলমান কর্মসূচি' : 'Active Program')}
+                      </span>
+                      <span className="text-stone-400">·</span>
+                      <span className="text-stone-600">
+                        {camp.beneficiariesImpacted} {lang === 'bn' ? 'জন উপকৃত' : 'impacted'}
+                      </span>
+                    </div>
+
+                    <h3 className="font-serif-editorial text-lg font-bold text-[#1A1917] leading-snug mb-2">
+                      {camp.title[lang]}
+                    </h3>
+
+                    <p className="text-xs sm:text-sm text-stone-600 line-clamp-3 leading-relaxed">
+                      {camp.description[lang]}
+                    </p>
                   </div>
-                </article>
-              );
-            })}
+                </div>
+
+                <div className="px-5 sm:px-6 pb-5 pt-2">
+                  <button
+                    onClick={() => {
+                      onNavigateTab('campaigns');
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    className="w-full py-2.5 bg-[#0F3D2E] hover:bg-[#09291E] text-white font-semibold text-xs sm:text-sm rounded-sm transition-colors cursor-pointer inline-flex items-center justify-center gap-1.5"
+                  >
+                    <span>{lang === 'bn' ? 'বিস্তারিত কার্যক্রম দেখুন' : 'View Program Details'}</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       </section>
@@ -265,19 +248,12 @@ export const HomeQuickNavCards: React.FC<HomeQuickNavCardsProps> = ({
               </h2>
               <p className="text-sm text-stone-600 mt-1.5 max-w-2xl">
                 {lang === 'bn'
-                  ? 'যেকোনো বিভাগে ক্লিক করে সংশ্লিষ্ট প্রতিবেদন, লাইভ লেজার হিসাব অথবা প্রাতিষ্ঠানিক সেবাসমূহে প্রবেশ করুন।'
-                  : 'Select any department to inspect dedicated field reports, live ledgers, and humanitarian services.'}
+                  ? 'যেকোনো বিভাগে ক্লিক করে সংশ্লিষ্ট প্রতিবেদন, মানবিক সেবা অথবা প্রাতিষ্ঠানিক তথ্যে প্রবেশ করুন।'
+                  : 'Select any department to inspect dedicated field reports, humanitarian services, and leadership.'}
               </p>
             </div>
 
             <div className="flex flex-wrap items-center gap-2">
-              <button
-                onClick={onOpenZakat}
-                className="px-3 py-1.5 bg-white hover:bg-stone-100 text-[#1A1917] text-xs font-semibold rounded-sm border border-stone-300 transition-colors flex items-center gap-1.5 cursor-pointer"
-              >
-                <Calculator className="w-3.5 h-3.5 text-[#0F3D2E]" />
-                <span>{lang === 'bn' ? 'যাকাত ক্যালকুলেটর' : 'Zakat Calculator'}</span>
-              </button>
               <button
                 onClick={onOpenAidTracking}
                 className="px-3 py-1.5 bg-white hover:bg-stone-100 text-[#1A1917] text-xs font-semibold rounded-sm border border-stone-300 transition-colors flex items-center gap-1.5 cursor-pointer"

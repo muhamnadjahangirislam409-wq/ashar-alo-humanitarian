@@ -85,16 +85,28 @@ export const TabFooterNav: React.FC<TabFooterNavProps> = ({
         </div>
 
         <div className="flex items-center gap-3 w-full sm:w-auto justify-end">
-          <span className="text-xs text-[#57534E] hidden md:inline">
-            {lang === 'bn' ? 'সরাসরি মানবিক তহবিলে সহায়তা:' : 'Support direct field operations:'}
-          </span>
-          <button
-            onClick={onOpenDonate}
-            className="flex items-center justify-center gap-2 px-4 py-2 bg-[#0F3D2E] hover:bg-[#0A2B20] text-white font-semibold text-xs sm:text-sm rounded-sm transition-colors shrink-0 cursor-pointer w-full sm:w-auto"
-          >
-            <Heart className="w-4 h-4 shrink-0" />
-            <span>{lang === 'bn' ? 'অনুদান দিন' : 'Donate Now'}</span>
-          </button>
+          {currentTab === 'home' ? (
+            <button
+              onClick={() => handleSwitch('volunteer')}
+              className="flex items-center justify-center gap-2 px-4 py-2 bg-[#0F3D2E] hover:bg-[#0A2B20] text-white font-semibold text-xs sm:text-sm rounded-sm transition-colors shrink-0 cursor-pointer w-full sm:w-auto"
+            >
+              <span>{lang === 'bn' ? 'স্বেচ্ছাসেবক হিসেবে যুক্ত হোন' : 'Join as Volunteer'}</span>
+              <ChevronRight className="w-4 h-4 shrink-0" />
+            </button>
+          ) : (
+            <>
+              <span className="text-xs text-[#57534E] hidden md:inline">
+                {lang === 'bn' ? 'সরাসরি মানবিক তহবিলে সহায়তা:' : 'Support direct field operations:'}
+              </span>
+              <button
+                onClick={onOpenDonate}
+                className="flex items-center justify-center gap-2 px-4 py-2 bg-[#0F3D2E] hover:bg-[#0A2B20] text-white font-semibold text-xs sm:text-sm rounded-sm transition-colors shrink-0 cursor-pointer w-full sm:w-auto"
+              >
+                <Heart className="w-4 h-4 shrink-0" />
+                <span>{lang === 'bn' ? 'অনুদান দিন' : 'Donate Now'}</span>
+              </button>
+            </>
+          )}
         </div>
       </div>
     </div>

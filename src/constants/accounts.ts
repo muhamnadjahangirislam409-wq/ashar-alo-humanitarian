@@ -58,10 +58,10 @@ export interface LeadershipMember {
 
 export const EXECUTIVE_LEADERSHIP: LeadershipMember[] = [
   {
-    name: { bn: 'মো: মোশাররফ হোসেন', en: 'Md. Mosharraf Hossain' },
-    role: { bn: 'প্রতিষ্ঠাতা ও সভাপতি', en: 'Founder & President' },
+    name: { bn: 'জাহাঙ্গীর হোছাইন', en: 'Jahangir Hossain' },
+    role: { bn: 'প্রতিষ্ঠাতা সভাপতি ও চেয়ারম্যান', en: 'Founder President & Chairman' },
     designation: { bn: 'সাবেক উপ-পরিচালক, সমাজসেবা অধিদপ্তর', en: 'Former Deputy Director, Department of Social Services' },
-    phone: '+880 1711-234567',
+    phone: '01870-717294, 01815-959409',
     email: 'president@asharalofoundation.org'
   },
   {
