@@ -275,8 +275,8 @@ export const AidTrackingModal: React.FC<AidTrackingModalProps> = ({
                   </span>
                   <span>
                     {lang === 'bn'
-                      ? 'যেকোনো আপডেট জানতে আমাদের সেন্ট্রাল এইড হটলাইন 01711-000222 (সকাল ৯টা - রাত ৯টা) নম্বরে যোগাযোগ করে টোকেন নম্বরটি জানান।'
-                      : 'Call central aid hotline 01711-000222 (9 AM - 9 PM) quoting your token ID.'}
+                      ? 'যেকোনো আপডেট জানতে আমাদের চেয়ারম্যান ও সেন্ট্রাল এইড হটলাইন 01870-717294 (সকাল ৯টা - রাত ৯টা) নম্বরে যোগাযোগ করে টোকেন নম্বরটি জানান।'
+                      : 'Call central aid hotline 01870-717294 (9 AM - 9 PM) quoting your token ID.'}
                   </span>
                 </div>
               </div>

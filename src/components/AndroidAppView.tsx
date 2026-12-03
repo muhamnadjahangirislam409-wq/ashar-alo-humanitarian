@@ -293,8 +293,8 @@ export const AndroidAppView: React.FC<AndroidAppViewProps> = ({
                         <span className="font-mono font-bold text-xs text-emerald-950">{acc.number}</span>
                         <button
                           onClick={() => {
-                            navigator.clipboard.writeText(acc.number.replace(/[^0-9]/g, ''));
-                            showToast(lang === 'bn' ? 'অ্যাকাউন্ট নম্বর কপি হয়েছে!' : 'Account number copied!');
+                            navigator.clipboard.writeText(acc.number.replace(/[\s-]/g, ''));
+                            showToast(lang === 'bn' ? 'তথ্য কপি হয়েছে!' : 'Copied!');
                           }}
                           className="text-[10px] text-emerald-800 font-semibold underline cursor-pointer"
                         >

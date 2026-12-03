@@ -99,7 +99,7 @@ export const INITIAL_DONATIONS: Donation[] = [
     },
     amount: 15000,
     paymentMethod: 'bkash',
-    targetAccount: '01711-000222 (bKash Merchant)',
+    targetAccount: 'ABC-XXXX-XXXX (bKash)',
     senderNumber: '01712458920',
     transactionId: 'BK9L8M72XP',
     status: 'approved',
@@ -124,7 +124,7 @@ export const INITIAL_DONATIONS: Donation[] = [
     },
     amount: 5000,
     paymentMethod: 'nagad',
-    targetAccount: '01811-000333 (Nagad Merchant)',
+    targetAccount: 'ABC-XXXX-XXXX (Nagad)',
     senderNumber: '01918334455',
     transactionId: 'NG771A990B',
     status: 'approved',
@@ -150,7 +150,7 @@ export const INITIAL_DONATIONS: Donation[] = [
     },
     amount: 25000,
     paymentMethod: 'bank',
-    targetAccount: 'Islami Bank A/C: 2050145020123456',
+    targetAccount: 'Bank A/C: ABCD-EFGH-IJKL-MNOP',
     senderNumber: 'HSBC Remittance UK',
     transactionId: 'FT2610248831',
     status: 'approved',
@@ -175,7 +175,7 @@ export const INITIAL_DONATIONS: Donation[] = [
     },
     amount: 3000,
     paymentMethod: 'bkash',
-    targetAccount: '01711-000222 (bKash Merchant)',
+    targetAccount: 'ABC-XXXX-XXXX (bKash)',
     senderNumber: '01822998877',
     transactionId: 'BK3A9P442Q',
     status: 'pending',
@@ -366,11 +366,24 @@ class CentralDatabaseEngine {
       return legacyImageMap[filename] || normalized;
     };
 
+    const normalizeTargetAccount = (targetAccount?: string) => {
+      if (!targetAccount) return targetAccount;
+      return targetAccount
+        .replace(/01711-?000222/g, 'ABC-XXXX-XXXX')
+        .replace(/01811-?000333/g, 'ABC-XXXX-XXXX')
+        .replace(/01911-?000444-?9/g, 'ABC-XXXX-XXXX-X')
+        .replace(/2050\s?1450\s?2012\s?3456/g, 'ABCD-EFGH-IJKL-MNOP');
+    };
+
     return {
       ...targetState,
       campaigns: (targetState.campaigns || []).map((camp) => ({
         ...camp,
         imageUrl: normalizeUrl(camp.imageUrl) || camp.imageUrl
+      })),
+      donations: (targetState.donations || []).map((don) => ({
+        ...don,
+        targetAccount: normalizeTargetAccount(don.targetAccount) || don.targetAccount
       }))
     };
   }

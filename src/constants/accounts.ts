@@ -2,48 +2,48 @@ import { AccountInfo, LocalizedString } from '../types';
 
 export const FOUNDATION_ACCOUNTS: AccountInfo[] = [
   {
-    name: 'bKash Merchant Account',
-    type: 'bKash Merchant (Official)',
-    number: '01711-000222',
+    name: 'bKash Account (বিকাশ)',
+    type: 'bKash (নম্বর যুক্ত করা হয়নি)',
+    number: 'ABC-XXXX-XXXX',
     ussdCode: '*247#',
     iconType: 'bkash',
     instructions: {
-      bn: 'আপনার বিকাশ অ্যাপের "Payment" অপশনে যান অথবা *247# ডায়াল করে ৩ চাপুন। আশার আলো মার্চেন্ট নম্বর 01711000222 দিন। অনুদানের পরিমাণ লিখে রেফারেন্সে আপনার নাম বা সংশ্লিষ্ট ক্যাম্পেইনের নাম লিখুন। পিন নম্বর দিয়ে লেনদেন সম্পন্ন করে প্রাপ্ত ট্রানজেকশন আইডি (TrxID) নিচে সাবমিট করুন।',
-      en: 'Open bKash App, select "Payment" or dial *247# and choose 3. Enter Official Merchant Number 01711000222, enter amount, reference, and your PIN. Copy the Transaction ID (TrxID) and submit below.'
+      bn: 'অফিসিয়াল বিকাশ নম্বর এখনো যুক্ত করা হয়নি (নমুনা অক্ষর: ABC-XXXX-XXXX)। সঠিক নম্বর আপডেট না হওয়া পর্যন্ত অনুগ্রহ করে কোনো নম্বরে টাকা পাঠাবেন না; প্রয়োজনে চেয়ারম্যান হটলাইনে যোগাযোগ করুন।',
+      en: 'Official bKash number has not been added yet (Placeholder: ABC-XXXX-XXXX). Please do not send money until the verified number is published.'
     }
   },
   {
-    name: 'Nagad Merchant Account',
-    type: 'Nagad Merchant (Official)',
-    number: '01811-000333',
+    name: 'Nagad Account (নগদ)',
+    type: 'Nagad (নম্বর যুক্ত করা হয়নি)',
+    number: 'ABC-XXXX-XXXX',
     ussdCode: '*167#',
     iconType: 'nagad',
     instructions: {
-      bn: 'আপনার নগদ অ্যাপ থেকে "মার্চেন্ট পে" নির্বাচন করুন অথবা *167# ডায়াল করে ৪ চাপুন। আশার আলো মার্চেন্ট নম্বর দিন 01811000333। টাকার পরিমাণ ও পিন দিয়ে লেনদেন সম্পন্ন করে এসএমএস-এ আসা TrxID নিচে লিখুন।',
-      en: 'Open Nagad App, choose "Merchant Pay" or dial *167# and select 4. Enter Number 01811000333, amount, and PIN. Save the TrxID received in SMS and submit below.'
+      bn: 'অফিসিয়াল নগদ নম্বর এখনো যুক্ত করা হয়নি (নমুনা অক্ষর: ABC-XXXX-XXXX)। সঠিক নম্বর আপডেট না হওয়া পর্যন্ত অনুগ্রহ করে কোনো নম্বরে টাকা পাঠাবেন না।',
+      en: 'Official Nagad number has not been added yet (Placeholder: ABC-XXXX-XXXX). Please do not transfer funds until the verified number is published.'
     }
   },
   {
-    name: 'Rocket Corporate Account',
-    type: 'DBBL Rocket (Official)',
-    number: '01911-000444-9',
+    name: 'Rocket Account (রকেট)',
+    type: 'DBBL Rocket (নম্বর যুক্ত করা হয়নি)',
+    number: 'ABC-XXXX-XXXX-X',
     ussdCode: '*322#',
     iconType: 'rocket',
     instructions: {
-      bn: 'রকেট অ্যাপ থেকে "Merchant Pay" বা "Send Money" নির্বাচন করুন অথবা *322# ডায়াল করুন। রকেট নম্বর 019110004449 দিন এবং লেনদেন সম্পন্ন করে প্রাপ্ত ট্রানজেকশন আইডি সংরক্ষণ করুন।',
-      en: 'Open Rocket App, select "Merchant Pay" or dial *322#. Enter Rocket number 019110004449, complete transfer, and note down the TrxID.'
+      bn: 'অফিসিয়াল রকেট নম্বর এখনো যুক্ত করা হয়নি (নমুনা অক্ষর: ABC-XXXX-XXXX-X)। সঠিক নম্বর আপডেট না হওয়া পর্যন্ত কোনো নম্বরে টাকা পাঠাবেন না।',
+      en: 'Official Rocket number has not been added yet (Placeholder: ABC-XXXX-XXXX-X). Please wait for the verified number before sending funds.'
     }
   },
   {
-    name: 'Islami Bank Bangladesh PLC',
-    type: 'Corporate Current Account (A/C)',
-    number: '2050 1450 2012 3456',
-    branch: 'গুলশান কর্পোরেট শাখা, ঢাকা (Gulshan Corporate Branch)',
-    routingNumber: '125271890',
+    name: 'Bank Account (ব্যাংক হিসাব)',
+    type: 'Bank Account (নম্বর যুক্ত করা হয়নি)',
+    number: 'ABCD-EFGH-IJKL-MNOP',
+    branch: 'শাখা যুক্ত করা হয়নি (ABC শাখা)',
+    routingNumber: 'ABC-XXXXXX',
     iconType: 'bank',
     instructions: {
-      bn: 'হিসাবের নাম: Ashar Alo Humanitarian Foundation। যেকোনো ব্যাংক থেকে ইন্টারনেট ব্যাংকিং (BEFTN / NPSB / RTGS), CellFin অ্যাপ, বা ব্যাংক কাউন্টারে সরাসরি জমা দেওয়া যাবে। প্রবাসী শুভাকাঙ্ক্ষীরা সরাসরি এই হিসাবে রেমিট্যান্স পাঠাতে পারবেন।',
-      en: 'Account Name: Ashar Alo Humanitarian Foundation. Transfer via any Bank App, BEFTN, NPSB, RTGS, or direct counter deposit. Foreign remittances are accepted directly into this account.'
+      bn: 'ব্যাংক হিসাব নম্বর এখনো যুক্ত করা হয়নি (নমুনা অক্ষর: ABCD-EFGH-IJKL-MNOP)। সঠিক হিসাব ও শাখার তথ্য আপডেট না হওয়া পর্যন্ত টাকা পাঠাবেন না।',
+      en: 'Bank account details have not been added yet (Placeholder: ABCD-EFGH-IJKL-MNOP). Please verify with foundation leadership before transferring funds.'
     }
   }
 ];

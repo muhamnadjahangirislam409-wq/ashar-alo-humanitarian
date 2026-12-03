@@ -24,16 +24,31 @@ export const PaymentAccountsList: React.FC<PaymentAccountsListProps> = ({
     setTimeout(() => setCopiedId(null), 2000);
   };
 
+  const hasPlaceholderAccounts = FOUNDATION_ACCOUNTS.some((a) => a.number.includes('ABC'));
+
   return (
     <div className="space-y-4">
-      <div className="flex items-center justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <h4 className="text-sm font-bold text-stone-900 uppercase tracking-wide">
           {lang === 'bn' ? 'ফাউন্ডেশনের অফিসিয়াল অ্যাকাউন্ট নম্বরসমূহ' : 'Official Foundation Payment Channels'}
         </h4>
         <span className="text-xs text-stone-500">
-          {lang === 'bn' ? 'ক্লিক করে নম্বর কপি করুন' : 'Click to copy number'}
+          {hasPlaceholderAccounts
+            ? (lang === 'bn' ? 'নম্বর শীঘ্রই যুক্ত হবে' : 'Numbers pending update')
+            : (lang === 'bn' ? 'ক্লিক করে নম্বর কপি করুন' : 'Click to copy number')}
         </span>
       </div>
+
+      {hasPlaceholderAccounts && (
+        <div className="rounded-lg border border-amber-300 bg-amber-50 px-3.5 py-2.5 text-xs text-amber-900 leading-relaxed">
+          <strong className="font-bold">
+            {lang === 'bn' ? 'সতর্কতা:' : 'Notice:'}
+          </strong>{' '}
+          {lang === 'bn'
+            ? 'নগদ, বিকাশ, রকেট ও ব্যাংকের আসল নম্বর এখনো যুক্ত করা হয়নি। ভুল নম্বরে টাকা পাঠানো এড়াতে অক্ষর (ABC) নমুনা দেখানো হয়েছে—আসল নম্বর জানতে চেয়ারম্যান (01870-717294) এর সাথে যোগাযোগ করুন।'
+            : 'Official Nagad, bKash, Rocket, and bank account numbers are not yet added. Letter placeholders (ABC) are shown to prevent accidental transfers.'}
+        </div>
+      )}
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {FOUNDATION_ACCOUNTS.map((acc, idx) => {
