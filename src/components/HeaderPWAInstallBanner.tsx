@@ -97,8 +97,8 @@ export const HeaderPWAInstallBanner: React.FC<HeaderPWAInstallBannerProps> = ({ 
       </aside>
 
       {showIOSModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs p-4">
-          <div className="w-full max-w-sm rounded-md bg-white p-5 shadow-2xl border border-[#E4E0D8] text-[#1A1917]">
+        <div className="fixed inset-0 z-50 overflow-y-auto overscroll-contain flex items-start justify-center bg-black/60 backdrop-blur-xs p-4">
+          <div className="w-full max-w-sm my-auto max-h-[90dvh] overflow-y-auto rounded-md bg-white p-5 shadow-2xl border border-[#E4E0D8] text-[#1A1917]">
             <div className="flex items-center justify-between pb-3 border-b border-[#E4E0D8]">
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 rounded-sm bg-[#0F3D2E] flex items-center justify-center text-white">
@@ -165,8 +165,8 @@ export const HeaderPWAInstallBanner: React.FC<HeaderPWAInstallBannerProps> = ({ 
       )}
 
       {showAndroidManualModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs p-4">
-          <div className="w-full max-w-sm rounded-md bg-white p-5 shadow-2xl border border-[#E4E0D8] text-[#1A1917]">
+        <div className="fixed inset-0 z-50 overflow-y-auto overscroll-contain flex items-start justify-center bg-black/60 backdrop-blur-xs p-4">
+          <div className="w-full max-w-sm my-auto max-h-[90dvh] overflow-y-auto rounded-md bg-white p-5 shadow-2xl border border-[#E4E0D8] text-[#1A1917]">
             <div className="flex items-center justify-between pb-3 border-b border-[#E4E0D8]">
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 rounded-sm bg-[#0F3D2E] flex items-center justify-center text-white">

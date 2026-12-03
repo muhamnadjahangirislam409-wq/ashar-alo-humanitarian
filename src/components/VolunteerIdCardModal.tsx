@@ -38,8 +38,8 @@ export const VolunteerIdCardModal: React.FC<VolunteerIdCardModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-stone-950/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 print:p-0 print:bg-white">
-      <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden my-4 max-h-[96vh] flex flex-col print:shadow-none print:border-none print:max-h-none print:m-0">
+    <div className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-stone-950/80 backdrop-blur-xs flex items-start justify-center p-3 sm:p-6 print:p-0 print:bg-white">
+      <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden my-auto max-h-[94dvh] flex flex-col print:shadow-none print:border-none print:max-h-none print:m-0">
         
         {/* Header (Hidden when printing) */}
         <div className="bg-emerald-950 text-white px-6 py-4 flex items-center justify-between shrink-0 print:hidden">
@@ -107,10 +107,10 @@ export const VolunteerIdCardModal: React.FC<VolunteerIdCardModalProps> = ({
         </div>
 
         {/* Printable ID Card Container */}
-        <div className="p-6 sm:p-8 overflow-y-auto flex-1 flex flex-col items-center justify-center bg-stone-50 print:bg-white print:p-0">
+        <div className="p-6 sm:p-8 overflow-y-auto overscroll-contain flex-1 flex flex-col items-center justify-start bg-stone-50 print:bg-white print:p-0">
           
           {activeVol ? (
-            <div className="w-full max-w-md bg-white rounded-2xl shadow-xl border-2 border-emerald-900 overflow-hidden relative print:shadow-none print:border-2 print:border-emerald-950">
+            <div className="w-full max-w-md my-auto bg-white rounded-2xl shadow-xl border-2 border-emerald-900 overflow-hidden relative shrink-0 print:shadow-none print:border-2 print:border-emerald-950">
               
               {/* Card Top Brand Band */}
               <div className="bg-emerald-900 text-white p-4 text-center relative overflow-hidden">

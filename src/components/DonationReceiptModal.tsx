@@ -23,11 +23,11 @@ export const DonationReceiptModal: React.FC<DonationReceiptModalProps> = ({
   const isApproved = donation.status === 'approved';
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-stone-950/70 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
-      <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden my-6">
+    <div className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-stone-950/70 backdrop-blur-xs flex items-start justify-center p-3 sm:p-4 print:static print:overflow-visible print:bg-white print:p-0">
+      <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden my-auto max-h-[92dvh] flex flex-col print:max-h-none print:shadow-none print:border-none print:m-0">
         
         {/* Top Control Bar (Hidden during print) */}
-        <div className="no-print bg-stone-900 text-white px-6 py-3.5 flex items-center justify-between">
+        <div className="no-print bg-stone-900 text-white px-6 py-3.5 flex items-center justify-between shrink-0">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
             <span className="text-xs sm:text-sm font-semibold">
@@ -53,7 +53,8 @@ export const DonationReceiptModal: React.FC<DonationReceiptModalProps> = ({
         </div>
 
         {/* The Printable Physical Receipt Layout */}
-        <div className="printable-voucher p-6 sm:p-8 bg-[#fdfcf9] text-stone-900 border border-stone-300 m-2 sm:m-4 rounded-xl relative">
+        <div className="flex-1 overflow-y-auto overscroll-contain p-2 sm:p-4 print:overflow-visible print:p-0">
+          <div className="printable-voucher p-6 sm:p-8 bg-[#fdfcf9] text-stone-900 border border-stone-300 rounded-xl relative">
           
           {/* Header Lockup with Foundation Seal */}
           <div className="border-b-2 border-stone-800 pb-4 mb-6">
@@ -239,6 +240,7 @@ export const DonationReceiptModal: React.FC<DonationReceiptModalProps> = ({
 
           </div>
 
+          </div>
         </div>
 
       </div>

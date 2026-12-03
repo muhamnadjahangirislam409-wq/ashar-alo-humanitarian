@@ -116,11 +116,11 @@ export const DonationFormModal: React.FC<DonationFormModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-stone-950/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
-      <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden my-6">
+    <div className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-stone-950/60 backdrop-blur-xs flex items-start justify-center p-3 sm:p-4">
+      <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden my-auto max-h-[92dvh] flex flex-col">
         
         {/* Modal Top Bar */}
-        <div className="bg-stone-900 text-white px-6 py-4 flex items-center justify-between">
+        <div className="bg-stone-900 text-white px-6 py-4 flex items-center justify-between shrink-0">
           <div className="flex items-center gap-2.5">
             <HeartHandshake className="w-5 h-5 text-emerald-400" />
             <div>
@@ -142,7 +142,7 @@ export const DonationFormModal: React.FC<DonationFormModalProps> = ({
 
         {submittedDonation ? (
           /* Submission Success View */
-          <div className="p-6 sm:p-8 text-center space-y-4">
+          <div className="p-6 sm:p-8 text-center space-y-4 overflow-y-auto flex-1">
             <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center mx-auto">
               <CheckCircle2 className="w-10 h-10" />
             </div>
@@ -193,7 +193,7 @@ export const DonationFormModal: React.FC<DonationFormModalProps> = ({
           </div>
         ) : (
           /* Main Submission Form */
-          <form onSubmit={handleSubmit} className="p-6 space-y-5 max-h-[80vh] overflow-y-auto">
+          <form onSubmit={handleSubmit} className="p-6 space-y-5 flex-1 overflow-y-auto overscroll-contain">
             
             {/* Step 1: Payment Accounts Guide Drawer */}
             <div className="bg-stone-50 rounded-xl p-4 border border-stone-200">

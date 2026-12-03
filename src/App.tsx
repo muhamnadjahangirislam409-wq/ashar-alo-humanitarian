@@ -57,6 +57,24 @@ export default function App() {
     return () => unsubscribe();
   }, []);
 
+  // Lock background page scroll while any modal overlay is open
+  const hasOpenModal =
+    isDonationModalOpen ||
+    Boolean(receiptDonation) ||
+    isAdminOpen ||
+    isZakatOpen ||
+    isVolunteerCardOpen ||
+    isAidTrackingOpen;
+
+  useEffect(() => {
+    if (!hasOpenModal) return;
+    const prevOverflow = document.documentElement.style.overflowY;
+    document.documentElement.style.overflowY = 'hidden';
+    return () => {
+      document.documentElement.style.overflowY = prevOverflow;
+    };
+  }, [hasOpenModal]);
+
   const handleOpenDonate = (campaign?: Campaign, amount?: number) => {
     setSelectedCampaign(campaign || null);
     setPresetDonationAmount(amount);
@@ -123,7 +141,7 @@ export default function App() {
   );
 
   return (
-    <div className={`min-h-screen flex flex-col bg-[#FAF8F4] text-[#1A1917] pb-16 md:pb-0 ${lang === 'bn' ? 'font-bn' : 'font-en'}`}>
+    <div className={`min-h-dvh flex flex-col bg-[#FAF8F4] text-[#1A1917] overflow-x-clip pb-[calc(4.25rem+env(safe-area-inset-bottom))] md:pb-0 ${lang === 'bn' ? 'font-bn' : 'font-en'}`}>
 
       {/* Global Header */}
       <Header

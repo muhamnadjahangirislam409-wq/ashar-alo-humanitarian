@@ -106,7 +106,7 @@ export const AndroidAppView: React.FC<AndroidAppViewProps> = ({
       </div>
 
       {/* Android Smartphone Device Frame */}
-      <div className="relative w-full max-w-[390px] h-[780px] bg-black rounded-[48px] p-3 shadow-2xl border-4 border-stone-800 ring-1 ring-stone-700 overflow-hidden flex flex-col">
+      <div className="relative w-full max-w-[390px] h-[min(780px,80dvh)] bg-black rounded-[48px] p-3 shadow-2xl border-4 border-stone-800 ring-1 ring-stone-700 overflow-hidden flex flex-col">
         
         {/* Hardware Notch / Camera Pill */}
         <div className="absolute top-4 left-1/2 -translate-x-1/2 w-28 h-5 bg-black rounded-full z-50 flex items-center justify-center">

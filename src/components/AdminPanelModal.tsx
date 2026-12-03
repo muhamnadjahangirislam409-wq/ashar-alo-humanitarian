@@ -308,8 +308,8 @@ export const AdminPanelModal: React.FC<AdminPanelModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-stone-950/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
-      <div className="relative w-full max-w-4xl bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden my-4 max-h-[94vh] flex flex-col">
+    <div className="fixed inset-0 z-50 overflow-y-auto overscroll-contain bg-stone-950/75 backdrop-blur-xs flex items-start justify-center p-3 sm:p-4">
+      <div className="relative w-full max-w-4xl bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden my-auto max-h-[94dvh] flex flex-col">
         
         {/* Header */}
         <div className="bg-stone-900 text-white px-6 py-4 flex items-center justify-between shrink-0">
@@ -357,7 +357,7 @@ export const AdminPanelModal: React.FC<AdminPanelModalProps> = ({
         {/* Content Area */}
         {!currentUser ? (
           /* Real Server Login View */
-          <div className="p-6 sm:p-10 text-center max-w-md mx-auto my-auto space-y-4">
+          <div className="p-6 sm:p-10 text-center max-w-md w-full mx-auto my-auto space-y-4 overflow-y-auto flex-1">
             <div className="w-14 h-14 rounded-2xl bg-amber-50 text-amber-800 flex items-center justify-center mx-auto border border-amber-200">
               <Lock className="w-6 h-6" />
             </div>
