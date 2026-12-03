@@ -1,10 +1,14 @@
 // Minimal lightweight service worker for PWA installability and asset caching
-const CACHE_NAME = 'ashar-alo-v2';
+const CACHE_NAME = 'ashar-alo-v3';
 const PRECACHE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icon.svg'
+  './icon.svg',
+  './pwa-192x192.png',
+  './pwa-512x512.png',
+  './pwa-maskable-512x512.png',
+  './apple-touch-icon.png'
 ];
 
 self.addEventListener('install', (event) => {

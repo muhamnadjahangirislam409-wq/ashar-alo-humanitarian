@@ -181,7 +181,7 @@ export const VolunteerSection: React.FC<VolunteerSectionProps> = ({ lang, onView
                   required
                   value={district}
                   onChange={(e) => setDistrict(e.target.value)}
-                  placeholder="ঢাকা / চট্টগ্রাম / সিলেট / রংপুর..."
+                  placeholder={lang === 'bn' ? 'কক্সবাজার সদর / খুরুশকুল / চট্টগ্রাম / ঢাকা...' : "Cox's Bazar Sadar / Khurushkul / Chattogram..."}
                   className="w-full text-xs sm:text-sm bg-[#FAF8F4] border border-[#D6D1C7] rounded-sm px-3 py-2.5 text-[#1A1917] focus:outline-[#0F3D2E]"
                 />
               </div>

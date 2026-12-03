@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Language, Volunteer } from '../types';
+import { FOUNDATION_INFO } from '../constants/accounts';
 import { Shield, Printer, X, Search, CheckCircle2, UserCheck, Calendar, Droplet, MapPin, Award } from 'lucide-react';
 
 interface VolunteerIdCardModalProps {
@@ -228,8 +229,8 @@ export const VolunteerIdCardModal: React.FC<VolunteerIdCardModalProps> = ({
               <div className="bg-stone-100 px-4 py-2 border-t border-stone-200 text-center">
                 <span className="text-[9px] text-stone-500 block leading-tight">
                   {lang === 'bn'
-                    ? 'সরকারি জরুরি ত্রাণ অপারেশনে এই কার্ডটি বৈধ। জরুরি হটলাইন: 01711-000222'
-                    : 'Authorized for field relief distribution. Emergency Hotline: 01711-000222'}
+                    ? `সরকারি জরুরি ত্রাণ অপারেশনে এই কার্ডটি বৈধ। জরুরি হটলাইন: ${FOUNDATION_INFO.emergencyHotline}`
+                    : `Authorized for field relief distribution. Emergency Hotline: ${FOUNDATION_INFO.emergencyHotline}`}
                 </span>
               </div>
 

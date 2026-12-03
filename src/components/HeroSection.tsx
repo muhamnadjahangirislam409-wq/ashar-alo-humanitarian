@@ -10,7 +10,8 @@ import {
   Users,
   HeartHandshake,
   PhoneCall,
-  MapPin
+  MapPin,
+  MessageCircle
 } from 'lucide-react';
 
 interface HeroSectionProps {
@@ -67,8 +68,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       {/* Atmospheric Documentary Photography Backdrop */}
       <div className="absolute inset-0 pointer-events-none select-none">
         <img
-          src="./images/hero_humanitarian_relief_1792918377873.jpg"
-          alt="Ashar Alo Relief Field Team"
+          src="./images/khurushkul_coastal_relief_1796297015078.jpg"
+          alt="Ashar Alo Khurushkul Relief Field Team"
           className="w-full h-full object-cover opacity-30"
           referrerPolicy="no-referrer"
         />
@@ -197,21 +198,42 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 ))}
               </div>
 
-              <div className="bg-[#F4F1EA] border border-stone-200 rounded-sm p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-                <div className="flex items-center gap-2 text-[#1A1917]">
-                  <PhoneCall className="w-4 h-4 text-[#0F3D2E] shrink-0" />
-                  <div>
-                    <span className="text-[10px] text-stone-500 block leading-none">
-                      {lang === 'bn' ? 'জরুরি মানবিক হটলাইন' : 'Emergency Helpline'}
-                    </span>
-                    <span className="font-mono-num font-bold text-sm text-[#0F3D2E]">
-                      {FOUNDATION_INFO.emergencyHotline}
-                    </span>
+              <div className="bg-[#F4F1EA] border border-stone-200 rounded-sm p-3.5 space-y-2.5 text-xs">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2 text-[#1A1917]">
+                    <PhoneCall className="w-4 h-4 text-[#0F3D2E] shrink-0" />
+                    <div>
+                      <span className="text-[10px] text-stone-500 block leading-none">
+                        {lang === 'bn' ? 'জরুরি মানবিক ও চেয়ারম্যান হটলাইন' : 'Emergency & Chairman Hotline'}
+                      </span>
+                      <span className="font-mono-num font-bold text-sm text-[#0F3D2E]">
+                        {FOUNDATION_INFO.emergencyHotline}
+                      </span>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-1.5 text-[11px] text-stone-600">
+                    <MapPin className="w-3.5 h-3.5 text-[#9A3412] shrink-0" />
+                    <span>{lang === 'bn' ? 'খুরুশকুল, কক্সবাজার সদর' : "Khurushkul, Cox's Bazar"}</span>
                   </div>
                 </div>
-                <div className="flex items-center gap-1.5 text-[11px] text-stone-600">
-                  <MapPin className="w-3.5 h-3.5 text-[#9A3412] shrink-0" />
-                  <span>{lang === 'bn' ? 'উত্তরা, ঢাকা-১২৩০' : 'Uttara, Dhaka'}</span>
+
+                <div className="grid grid-cols-2 gap-2 pt-1 border-t border-stone-200/80">
+                  <a
+                    href={`tel:+${FOUNDATION_INFO.whatsappNumber}`}
+                    className="inline-flex items-center justify-center gap-1.5 py-2 px-3 bg-white hover:bg-stone-100 text-[#0F3D2E] font-bold text-xs rounded-sm border border-stone-300 transition-colors"
+                  >
+                    <PhoneCall className="w-3.5 h-3.5 shrink-0" />
+                    <span>{lang === 'bn' ? 'সরাসরি কল করুন' : 'Call Now'}</span>
+                  </a>
+                  <a
+                    href={`https://wa.me/${FOUNDATION_INFO.whatsappNumber}?text=${encodeURIComponent('আসসালামু আলাইকুম, আশার আলো মানবিক ফাউন্ডেশন সম্পর্কে যোগাযোগ করতে চাই।')}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-1.5 py-2 px-3 bg-[#15803D] hover:bg-[#166534] text-white font-bold text-xs rounded-sm transition-colors"
+                  >
+                    <MessageCircle className="w-3.5 h-3.5 shrink-0" />
+                    <span>{lang === 'bn' ? 'হোয়াটসঅ্যাপ' : 'WhatsApp'}</span>
+                  </a>
                 </div>
               </div>
 

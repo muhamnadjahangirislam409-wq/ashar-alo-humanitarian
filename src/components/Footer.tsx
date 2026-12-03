@@ -2,7 +2,7 @@ import React from 'react';
 import { Language } from '../types';
 import { FOUNDATION_INFO } from '../constants/accounts';
 import { TRANSLATIONS } from '../constants/translations';
-import { ShieldCheck, Phone, Mail, MapPin, Globe } from 'lucide-react';
+import { ShieldCheck, Phone, Mail, MapPin, Globe, MessageCircle } from 'lucide-react';
 
 interface FooterProps {
   lang: Language;
@@ -99,11 +99,39 @@ export const Footer: React.FC<FooterProps> = ({
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-stone-400 shrink-0" />
-                <span className="font-mono-num">{FOUNDATION_INFO.emergencyHotline}</span>
+                <a href={`tel:+${FOUNDATION_INFO.whatsappNumber}`} className="font-mono-num hover:text-white transition-colors">
+                  {FOUNDATION_INFO.emergencyHotline}
+                </a>
+              </div>
+              <div className="flex items-center gap-2">
+                <Phone className="w-4 h-4 text-stone-400 shrink-0" />
+                <a href="tel:+8801815959409" className="font-mono-num hover:text-white transition-colors">
+                  {FOUNDATION_INFO.secondaryHotline}
+                </a>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-stone-400 shrink-0" />
-                <span>{FOUNDATION_INFO.email}</span>
+                <a href={`mailto:${FOUNDATION_INFO.email}`} className="hover:text-white transition-colors">
+                  {FOUNDATION_INFO.email}
+                </a>
+              </div>
+              <div className="flex flex-wrap items-center gap-2 pt-1.5">
+                <a
+                  href={`tel:+${FOUNDATION_INFO.whatsappNumber}`}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-stone-800 hover:bg-stone-700 text-white text-[11px] font-semibold rounded-sm border border-stone-700 transition-colors"
+                >
+                  <Phone className="w-3 h-3 text-emerald-400" />
+                  <span>{lang === 'bn' ? 'সরাসরি কল' : 'Call'}</span>
+                </a>
+                <a
+                  href={`https://wa.me/${FOUNDATION_INFO.whatsappNumber}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#15803D] hover:bg-[#166534] text-white text-[11px] font-semibold rounded-sm transition-colors"
+                >
+                  <MessageCircle className="w-3 h-3" />
+                  <span>{lang === 'bn' ? 'হোয়াটসঅ্যাপ' : 'WhatsApp'}</span>
+                </a>
               </div>
             </div>
           </div>

@@ -17,65 +17,65 @@ export const FieldGallerySection: React.FC<FieldGallerySectionProps> = ({
       fig: '০১',
       figEn: '01',
       title: {
-        bn: 'সুনামগঞ্জ ও সিলেট হাওরাঞ্চলে জরুরি নৌকাযোগে বন্যা ত্রাণ বিতরণ',
-        en: 'Emergency Boat Flood Relief in Sunamganj & Sylhet Haor'
+        bn: 'খুরুশকুল ইউনিয়নে উপকূলীয় ক্ষতিগ্রস্ত পরিবারে খাদ্য ও বিশুদ্ধ পানি বিতরণ',
+        en: "Coastal Food Rations & Clean Water Distribution in Khurushkul, Cox's Bazar"
       },
-      location: { bn: 'তাহিরপুর ও শাল্লা, সুনামগঞ্জ', en: 'Tahirpur & Shalla, Sunamganj' },
+      location: { bn: 'খুরুশকুল ইউনিয়ন, কক্সবাজার সদর', en: "Khurushkul Union, Cox's Bazar Sadar" },
       date: '২০২৬-০৮-১৫',
-      impact: { bn: '৪৫০ পরিবারকে শুকনো খাবার ও পানি বিশুদ্ধকরণ ট্যাবলেট', en: '450 families reached with food and water purification kits' },
-      image: './images/field_boat_flood_relief_1793265729456.jpg'
+      impact: { bn: '৪৫০ পরিবারকে চাল, ডাল ও নিরাপদ খাবার পানি প্রদান', en: '450 families reached with dry food rations and clean drinking water' },
+      image: './images/khurushkul_coastal_relief_1796297015078.jpg'
     },
     {
       id: 'field-2',
       fig: '০২',
       figEn: '02',
       title: {
-        bn: 'কুড়িগ্রাম ও উলিপুর চরাঞ্চলে তীব্র শীতে কম্বল ও সোয়েটার বিতরণ',
-        en: 'Winter Warmth Blankets & Sweaters in Rural Kurigram'
+        bn: 'বাঁকখালী নদী চ্যানেলে নৌকাযোগে জরুরি ত্রাণ ও পানির জারিকেন পৌঁছানো',
+        en: "Boat Relief Supply Delivery Along Bakkhali Channel, Khurushkul"
       },
-      location: { bn: 'উলিপুর ও চিলমারী, কুড়িগ্রাম', en: 'Ulipur & Chilmari, Kurigram' },
-      date: '২০২৬-০১-০৫',
-      impact: { bn: '৬০০ জন অসহায় প্রবীণ ও বিধবা নারীকে উষ্ণ বস্ত্র প্রদান', en: '600 impoverished elders provided warm blankets' },
-      image: './images/field_winter_blanket_relief_1793265729800.jpg'
+      location: { bn: 'বাঁকখালী তীর, খুরুশকুল, কক্সবাজার', en: "Bakkhali Bank, Khurushkul, Cox's Bazar" },
+      date: '২০২৬-০৯-২২',
+      impact: { bn: '৩৫০ দুর্গম উপকূলীয় পরিবারে জরুরি খাদ্য ও খাবার পানি', en: '350 coastal riverine households supplied emergency rations & water' },
+      image: './images/khurushkul_river_boat_aid_1796297016676.jpg'
     },
     {
       id: 'field-3',
       fig: '০৩',
       figEn: '03',
       title: {
-        bn: 'উত্তরবঙ্গে নদীভাঙন কবলিত পরিবারগুলোর মাঝে শুকনো খাদ্য ও টিন বিতরণ',
-        en: 'Emergency Food Supplies & Shelter Sheets for River Erosion Victims'
+        bn: 'খুরুশকুল কুলিয়াপাড়া ও ঘোনাপাড়ায় প্রবীণ ও বিধবাদের মাঝে শীতবস্ত্র বিতরণ',
+        en: "Winter Warmth Blankets for Elders & Widows in Khurushkul"
       },
-      location: { bn: 'রংপুর ও গাইবান্ধা চরাঞ্চল', en: 'Rangpur & Gaibandha' },
-      date: '২০২৬-০৯-২২',
-      impact: { bn: '৩৫০ পরিবারের পুনর্বাসনে গৃহনির্মাণ সহায়তা', en: '350 families supported with food & corrugated tin sheets' },
-      image: './images/hero_humanitarian_relief_1792918377873.jpg'
+      location: { bn: 'কুলিয়াপাড়া, খুরুশকুল, কক্সবাজার সদর', en: "Kuliapara, Khurushkul, Cox's Bazar Sadar" },
+      date: '২০২৬-০১-০৫',
+      impact: { bn: '৬০০ জন অসহায় প্রবীণ ও বিধবা নারীকে উষ্ণ কম্বল প্রদান', en: '600 impoverished elders provided warm wool blankets' },
+      image: './images/khurushkul_winter_blankets_1796297016537.jpg'
     },
     {
       id: 'field-4',
       fig: '০৪',
       figEn: '04',
       title: {
-        bn: 'সুবিধাবঞ্চিত শিশুদের জন্য উন্মুক্ত পাঠশালা ও স্কুলব্যাগ বিতরণ',
-        en: 'Open-Air Community School & School Kits for Slum Children'
+        bn: 'উপকূলীয় সুবিধাবঞ্চিত শিশুদের উন্মুক্ত পাঠশালা ও স্কুলব্যাগ উপহার',
+        en: "Coastal Community Learning Center & School Kits in Khurushkul"
       },
-      location: { bn: 'মিরপুর বেড়িবাঁধ ও গাবতলী কলোনি, ঢাকা', en: 'Mirpur & Gabtoli, Dhaka' },
+      location: { bn: 'আশ্রয়ণ ও চরপাড়া, খুরুশকুল, কক্সবাজার', en: "Charpara, Khurushkul, Cox's Bazar" },
       date: '২০২৬-১০-১০',
-      impact: { bn: '২০০ শিশুর খাতা, কলম, বই ও দৈনিক পুষ্টিকর টিফিন নিশ্চিতকরণ', en: '200 children provided notebooks, study bags & daily nutritious snack' },
-      image: './images/campaign_children_education_1792918378620.jpg'
+      impact: { bn: '২০০ শিশুর খাতা, কলম, স্কুলব্যাগ ও শিক্ষাসহায়তা নিশ্চিতকরণ', en: '200 coastal children provided notebooks, study bags & learning support' },
+      image: './images/khurushkul_children_school_1796297017113.jpg'
     },
     {
       id: 'field-5',
       fig: '০৫',
       figEn: '05',
       title: {
-        bn: 'বিনামূল্যে চক্ষু ছানি পরীক্ষা ও ২৫ জন প্রবীণের সফল লেন্স সংযোজন',
-        en: 'Free Eye Health Camp & Cataract Surgeries for Impoverished Elders'
+        bn: 'খুরুশকুল ইউনিয়নে বিনামূল্যে গ্রামীণ স্বাস্থ্য পরীক্ষা ও ওষুধ বিতরণ ক্যাম্প',
+        en: "Free Village Health Checkup & Medicine Distribution Camp in Khurushkul"
       },
-      location: { bn: 'গোয়াইনঘাট, সিলেট', en: 'Gowainghat, Sylhet' },
+      location: { bn: 'খুরুশকুল সদর, কক্সবাজার জেলা', en: "Khurushkul Sadar, Cox's Bazar District" },
       date: '২০২৬-১০-১৮',
-      impact: { bn: '৮৫০ জনকে ফ্রি ব্যবস্থাপত্র ও বিনামূল্যে ওষুধ বিতরণ', en: '850 patients treated with free diagnostic & surgical care' },
-      image: './images/campaign_flood_medical_aid_1792918378018.jpg'
+      impact: { bn: '৮৫০ জনকে ফ্রি ডাক্তারি পরামর্শ ও প্রয়োজনীয় ওষুধ বিতরণ', en: '850 patients treated with free consultations & essential medicines' },
+      image: './images/khurushkul_medical_camp_1796297018566.jpg'
     }
   ];
 

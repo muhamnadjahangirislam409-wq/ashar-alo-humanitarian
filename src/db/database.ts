@@ -31,13 +31,13 @@ export const INITIAL_CAMPAIGNS: Campaign[] = [
     },
     category: 'emergency',
     description: {
-      bn: 'দেশের বন্যাকবলিত উত্তরাঞ্চল ও চরাঞ্চলের প্রান্তিক পরিবারগুলোকে শুকনো খাবার, নিরাপদ পানি, ওরস্যালাইন ও ঘর মেরামতের টিন বিতরণ।',
-      en: 'Distribution of dry food rations, clean water, oral rehydration salts, and corrugated iron sheets for damaged rural shelters.'
+      bn: 'কক্সবাজার সদর ও খুরুশকুল ইউনিয়নসহ উপকূলীয় দুর্গত পরিবারগুলোকে শুকনো খাবার, বিশুদ্ধ পানি, ওরস্যালাইন ও ঘর মেরামতের টিন বিতরণ।',
+      en: 'Distribution of dry food rations, clean drinking water, oral rehydration salts, and corrugated tin sheets for coastal families in Khurushkul Union, Cox\'s Bazar Sadar.'
     },
     goalAmount: 1500000,
     raisedAmount: 895000,
     donorCount: 247,
-    imageUrl: './images/hero_humanitarian_relief_1792918377873.jpg',
+    imageUrl: './images/khurushkul_coastal_relief_1796297015078.jpg',
     startDate: '2026-08-10',
     status: 'urgent',
     urgencyLevel: 'high',
@@ -51,13 +51,13 @@ export const INITIAL_CAMPAIGNS: Campaign[] = [
     },
     category: 'education',
     description: {
-      bn: 'বস্তিবাসী ও এতিম শিশুদের জন্য উন্মুক্ত পাঠশালা, নতুন পাঠ্যবই, খাতা, রঙিন পেন্সিল ও দৈনিক পুষ্টিকর নাস্তা নিশ্চিতকরণ কর্মসূচি।',
-      en: 'Free community school access, textbooks, notebooks, stationery kits, and daily wholesome nutrition for slum and orphan children.'
+      bn: 'খুরুশকুল ও উপকূলীয় প্রান্তিক শিশুদের জন্য উন্মুক্ত পাঠশালা, নতুন পাঠ্যবই, খাতা, রঙিন পেন্সিল ও দৈনিক পুষ্টিকর নাস্তা নিশ্চিতকরণ কর্মসূচি।',
+      en: 'Free coastal community school access, textbooks, notebooks, stationery kits, and daily wholesome nutrition for underprivileged children in Khurushkul and Cox\'s Bazar.'
     },
     goalAmount: 800000,
     raisedAmount: 530000,
     donorCount: 189,
-    imageUrl: './images/campaign_children_education_1792918378620.jpg',
+    imageUrl: './images/khurushkul_children_school_1796297017113.jpg',
     startDate: '2026-09-01',
     status: 'active',
     urgencyLevel: 'normal',
@@ -71,13 +71,13 @@ export const INITIAL_CAMPAIGNS: Campaign[] = [
     },
     category: 'medical',
     description: {
-      bn: 'দূরবর্তী চরাঞ্চলে বিশেষজ্ঞ ডাক্তারদের মাধ্যমে বিনামূল্যে স্বাস্থ্য পরীক্ষা, প্রয়োজনীয় ওষুধ বিতরণ এবং অন্ধত্ব নিবারণে ছানি অপারেশন।',
-      en: 'Specialist doctor consultations, free prescription medication distribution, and cataract restoration surgeries for impoverished elders.'
+      bn: 'খুরুশকুল ইউনিয়ন ও উপকূলীয় গ্রামাঞ্চলে বিশেষজ্ঞ ডাক্তারদের মাধ্যমে বিনামূল্যে স্বাস্থ্য পরীক্ষা, প্রয়োজনীয় ওষুধ বিতরণ এবং অন্ধত্ব নিবারণে ছানি অপারেশন।',
+      en: 'Specialist doctor consultations, free prescription medication distribution, and cataract restoration surgeries for impoverished elders in Khurushkul Union and coastal Cox\'s Bazar.'
     },
     goalAmount: 650000,
     raisedAmount: 412000,
     donorCount: 112,
-    imageUrl: './images/campaign_flood_medical_aid_1792918378018.jpg',
+    imageUrl: './images/khurushkul_medical_camp_1796297018566.jpg',
     startDate: '2026-09-15',
     status: 'active',
     urgencyLevel: 'normal',
@@ -195,7 +195,7 @@ export const INITIAL_EXPENSES: Expense[] = [
     },
     amount: 145000,
     campaignId: 'camp-flood-relief',
-    paidTo: 'মেসার্স ভাই ভাই জেনারেল স্টোর, কুড়িগ্রাম',
+    paidTo: 'মেসার্স ভাই ভাই জেনারেল স্টোর, কক্সবাজার সদর',
     date: '2026-10-18',
     approvedBy: 'ত্রাণ সমন্বয়ক (Relief Coordinator)',
     notes: 'রসিদ ও ট্রাক চালানের ভাউচার অডিট ফাইলে সংরক্ষিত।'
@@ -210,7 +210,7 @@ export const INITIAL_EXPENSES: Expense[] = [
     },
     amount: 78000,
     campaignId: 'camp-street-education',
-    paidTo: 'নিউ ঢাকা প্রকাশনী ও স্টেশনারি',
+    paidTo: 'কক্সবাজার সদর লাইব্রেরি ও স্টেশনারি',
     date: '2026-10-20',
     approvedBy: 'শিক্ষা সচিব (Education Secretary)',
     notes: 'সরাসরি বিতরণ রসিদে শিক্ষার্থীদের টিপসই/স্বাক্ষর রয়েছে।'
@@ -237,22 +237,22 @@ export const INITIAL_AID_REQUESTS: AidRequest[] = [
     id: 'AID-2026-012',
     applicantName: 'মোছাম্মৎ রহিমা খাতুন',
     phone: '01733-112233',
-    district: 'কুড়িগ্রাম (সদর)',
+    district: 'খুরুশকুল ইউনিয়ন, কক্সবাজার সদর',
     nidOrBirthCert: '1982491290384',
     aidType: 'rehab',
-    description: 'নদীভাঙনে ভিটেমাটি বিলীন হয়ে গেছে। ৩ সন্তান নিয়ে খোলা আকাশের নিচে পলিথিন টাঙিয়ে বাস করছি। একটি টিনের চালা ঘর তৈরির সাহায্য চাই।',
+    description: 'জোয়ার-ভাটা ও ঘূর্ণিঝড়ে বসতঘর ক্ষতিগ্রস্ত হয়েছে। ৩ সন্তান নিয়ে খোলা আকাশের নিচে পলিথিন টাঙিয়ে বাস করছি। একটি টিনের চালা ঘর তৈরির সাহায্য চাই।',
     requestedAmount: 18000,
     familyMembers: 4,
     monthlyIncome: 3500,
     status: 'verified_approved',
     submittedAt: '2026-10-19T11:00:00Z',
-    fieldVerificationNote: 'স্থানীয় স্বেচ্ছাসেবক দল সরেজমিনে পরিদর্শন করে সত্যতা নিশ্চিত করেছে।'
+    fieldVerificationNote: 'খুরুশকুল স্থানীয় স্বেচ্ছাসেবক দল সরেজমিনে পরিদর্শন করে সত্যতা নিশ্চিত করেছে।'
   },
   {
     id: 'AID-2026-013',
     applicantName: 'মো: আব্দুল মালেক',
     phone: '01844-556677',
-    district: 'সিলেট (গোয়াইনঘাট)',
+    district: 'পোকখালী / খুরুশকুল, কক্সবাজার সদর',
     nidOrBirthCert: '1975912384756',
     aidType: 'medical',
     description: 'কিডনি ডায়ালাইসিস ও নিয়মিত ওষুধের খরচের জন্য ঋণে জর্জরিত। পরিবারের একমাত্র উপার্জনক্ষম ব্যক্তি আমি।',
@@ -271,7 +271,7 @@ export const INITIAL_VOLUNTEERS: Volunteer[] = [
     phone: '01755-998811',
     email: 'tanjila.haque@example.com',
     bloodGroup: 'B+',
-    district: 'ঢাকা',
+    district: 'খুরুশকুল, কক্সবাজার সদর',
     profession: 'বিশ্ববিদ্যালয় শিক্ষার্থী (সমাজকল্যাণ)',
     skills: ['ত্রাণ বিতরণ', 'প্রাথমিক চিকিৎসা', 'জরুরি সমন্বয়'],
     status: 'active',
@@ -283,7 +283,7 @@ export const INITIAL_VOLUNTEERS: Volunteer[] = [
     phone: '01922-334411',
     email: 'dr.mahfuz@example.com',
     bloodGroup: 'O+',
-    district: 'রংপুর',
+    district: 'কক্সবাজার সদর',
     profession: 'এমবিবিএস চিকিৎসক',
     skills: ['মেডিকেল ক্যাম্প', 'জরুরি স্বাস্থ্যসেবা'],
     status: 'active',
@@ -351,13 +351,26 @@ class CentralDatabaseEngine {
   }
 
   private normalizeAssetPaths(targetState: CentralDatabaseState): CentralDatabaseState {
+    const legacyImageMap: Record<string, string> = {
+      'hero_humanitarian_relief_1792918377873.jpg': './images/khurushkul_coastal_relief_1796297015078.jpg',
+      'campaign_children_education_1792918378620.jpg': './images/khurushkul_children_school_1796297017113.jpg',
+      'campaign_flood_medical_aid_1792918378018.jpg': './images/khurushkul_medical_camp_1796297018566.jpg',
+    };
+
+    const normalizeUrl = (url?: string) => {
+      if (!url) return url;
+      const normalized = url.startsWith('/src/assets/images/')
+        ? url.replace('/src/assets/images/', './images/')
+        : url;
+      const filename = normalized.split('/').pop() || '';
+      return legacyImageMap[filename] || normalized;
+    };
+
     return {
       ...targetState,
       campaigns: (targetState.campaigns || []).map((camp) => ({
         ...camp,
-        imageUrl: camp.imageUrl?.startsWith('/src/assets/images/')
-          ? camp.imageUrl.replace('/src/assets/images/', './images/')
-          : camp.imageUrl
+        imageUrl: normalizeUrl(camp.imageUrl) || camp.imageUrl
       }))
     };
   }

@@ -26,6 +26,8 @@ import { ZakatCalculatorModal } from './components/ZakatCalculatorModal';
 import { VolunteerIdCardModal } from './components/VolunteerIdCardModal';
 import { AidTrackingModal } from './components/AidTrackingModal';
 import { FloatingDonateButton } from './components/FloatingDonateButton';
+import { MobileBottomNav } from './components/MobileBottomNav';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { AndroidAppView } from './components/AndroidAppView';
 import { Footer } from './components/Footer';
 
@@ -121,7 +123,7 @@ export default function App() {
   );
 
   return (
-    <div className={`min-h-screen flex flex-col bg-[#FAF8F4] text-[#1A1917] ${lang === 'bn' ? 'font-bn' : 'font-en'}`}>
+    <div className={`min-h-screen flex flex-col bg-[#FAF8F4] text-[#1A1917] pb-16 md:pb-0 ${lang === 'bn' ? 'font-bn' : 'font-en'}`}>
 
       {/* Global Header */}
       <Header
@@ -258,7 +260,7 @@ export default function App() {
                   'Ashar Alo · Frontline Field Operations',
                   'ত্রাণ বিতরণ কার্যক্রম ও প্রামাণ্য চিত্রের আর্কাইভ',
                   'Field Operations & Documentary Archive',
-                  'সিলেট, কুড়িগ্রাম, রংপুর ও ঢাকায় সরাসরি পরিচালিত ত্রাণ বিতরণ এবং সুবিধাভোগীদের তথ্য।',
+                  'কক্সবাজার সদর, খুরুশকুল ইউনিয়ন ও উপকূলীয় অঞ্চলে সরাসরি পরিচালিত ত্রাণ বিতরণ এবং সুবিধাভোগীদের তথ্য।',
                   'Direct distribution photographs, beneficiary verification, and geotagged relief operations.',
                   'মাঠের কাজে সহায়তা দিন',
                   'Support Field Efforts',
@@ -475,12 +477,24 @@ export default function App() {
       />
 
       {/* Floating Donation Button (Shown outside Home tab to keep Home non-financial) */}
-      {activeTab !== 'home' && (
+      {activeTab !== 'home' && activeView === 'web' && (
         <FloatingDonateButton
           onOpenDonate={() => handleOpenDonate()}
           lang={lang}
         />
       )}
+
+      {/* Native Mobile App Bottom Navigation Bar */}
+      {activeView === 'web' && (
+        <MobileBottomNav
+          activeTab={activeTab}
+          onTabChange={setActiveTab}
+          lang={lang}
+        />
+      )}
+
+      {/* Offline Status Indicator */}
+      <OfflineIndicator lang={lang} />
 
       {/* Modals */}
       <DonationFormModal

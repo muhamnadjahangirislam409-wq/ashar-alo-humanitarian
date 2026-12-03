@@ -41,8 +41,8 @@ export const HomeQuickNavCards: React.FC<HomeQuickNavCardsProps> = ({
       meta: lang === 'bn' ? 'প্রত্যক্ষ মাঠ-চিত্র' : 'Field Documentation',
       titleBn: 'মাঠপর্যায়ে বাস্তবায়ন ও ছবি',
       titleEn: 'Field Gallery & Updates',
-      descBn: 'কুড়িগ্রাম, সিলেট ও উত্তরবঙ্গে ত্রাণ হস্তান্তরের বাস্তব চিত্র ও সুবিধাভোগীদের তথ্য।',
-      descEn: 'Real distribution photos and beneficiary updates across flood and cold zones.'
+      descBn: 'খুরুশকুল ইউনিয়ন, কক্সবাজার সদর ও উপকূলীয় অঞ্চলে ত্রাণ হস্তান্তরের বাস্তব চিত্র ও তথ্য।',
+      descEn: "Real distribution photos and beneficiary updates across Khurushkul & Cox's Bazar."
     },
     {
       index: '03',
@@ -84,19 +84,19 @@ export const HomeQuickNavCards: React.FC<HomeQuickNavCardsProps> = ({
 
   const featuredFieldMoments = [
     {
-      fig: lang === 'bn' ? 'সুনামগঞ্জ · হাওরাঞ্চল' : 'Sunamganj · Haor',
-      title: lang === 'bn' ? 'নৌকাযোগে জরুরি বন্যা ত্রাণ ও বিশুদ্ধ পানি বিতরণ' : 'Emergency Boat Flood Relief & Clean Water',
-      image: './images/field_boat_flood_relief_1793265729456.jpg'
+      fig: lang === 'bn' ? 'খুরুশকুল · বাঁকখালী তীর' : 'Khurushkul · Bakkhali',
+      title: lang === 'bn' ? 'নৌকাযোগে জরুরি ত্রাণ ও বিশুদ্ধ পানি বিতরণ' : 'Emergency Boat Relief & Clean Water',
+      image: './images/khurushkul_river_boat_aid_1796297016676.jpg'
     },
     {
-      fig: lang === 'bn' ? 'কুড়িগ্রাম · চরাঞ্চল' : 'Kurigram · Chars',
+      fig: lang === 'bn' ? 'কক্সবাজার সদর · খুরুশকুল' : "Cox's Bazar · Khurushkul",
       title: lang === 'bn' ? 'তীব্র শীতে অসহায় প্রবীণ ও বিধবাদের মাঝে শীতবস্ত্র' : 'Winter Blankets for Rural Elders & Widows',
-      image: './images/field_winter_blanket_relief_1793265729800.jpg'
+      image: './images/khurushkul_winter_blankets_1796297016537.jpg'
     },
     {
-      fig: lang === 'bn' ? 'সিলেট · চক্ষু ক্যাম্প' : 'Sylhet · Eye Camp',
-      title: lang === 'bn' ? 'বিনামূল্যে চক্ষু চিকিৎসা ও ২৫ জন প্রবীণের ছানি অপারেশন' : 'Free Medical Camp & Cataract Eye Surgeries',
-      image: './images/campaign_flood_medical_aid_1792918378018.jpg'
+      fig: lang === 'bn' ? 'খুরুশকুল · চিকিৎসা ক্যাম্প' : 'Khurushkul · Health Camp',
+      title: lang === 'bn' ? 'বিনামূল্যে গ্রামীণ স্বাস্থ্য পরীক্ষা ও ওষুধ বিতরণ' : 'Free Rural Medical Checkup & Medicine Camp',
+      image: './images/khurushkul_medical_camp_1796297018566.jpg'
     }
   ];
 

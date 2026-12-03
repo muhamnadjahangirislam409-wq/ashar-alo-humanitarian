@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhamnadjahangirislam409-wq.github.io/ashar-alo-humanitarian/sitemap.xml

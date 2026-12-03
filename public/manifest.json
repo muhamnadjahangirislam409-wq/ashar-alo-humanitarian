@@ -2,7 +2,7 @@
   "id": "./",
   "name": "আশার আলো মানবিক ফাউন্ডেশন",
   "short_name": "আশার আলো",
-  "description": "আশার আলো মানবিক ফাউন্ডেশন — মানবসেবায় নিবেদিত প্রাণ। অনুদান যাচাই, স্বচ্ছ হিসাব ও সার্বিক সহায়তা।",
+  "description": "আশার আলো মানবিক ফাউন্ডেশন — মানবসেবায় নিবেদিত প্রাণ। মাঠপর্যায়ের ত্রাণ, স্বেচ্ছাসেবক সেবা ও স্বচ্ছ হিসাব।",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,14 +11,26 @@
   "theme_color": "#0F3D2E",
   "icons": [
     {
-      "src": "./icon.svg",
+      "src": "./pwa-192x192.png",
       "sizes": "192x192",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon.svg",
+      "src": "./pwa-512x512.png",
       "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     }

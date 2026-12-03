@@ -1,7 +1,7 @@
 import React from 'react';
 import { Language } from '../types';
 import { EXECUTIVE_LEADERSHIP, FOUNDATION_INFO } from '../constants/accounts';
-import { ShieldCheck, Mail, Phone } from 'lucide-react';
+import { ShieldCheck, Mail, Phone, MessageCircle } from 'lucide-react';
 
 interface ExecutiveLeadershipProps {
   lang: Language;
@@ -48,17 +48,56 @@ export const ExecutiveLeadership: React.FC<ExecutiveLeadershipProps> = ({ lang }
                 </p>
               </div>
 
-              <div className="pt-4 mt-6 border-t border-[#E4E0D8] text-[11px] text-[#57534E] space-y-1.5 font-mono-num">
-                {member.phone && (
+              <div className="pt-4 mt-6 border-t border-[#E4E0D8] text-[11px] text-[#57534E] space-y-2 font-mono-num">
+                {member.phones && member.phones.length > 0 ? (
+                  <div className="space-y-1.5">
+                    {member.phones.map((num, pIdx) => (
+                      <a
+                        key={pIdx}
+                        href={`tel:+88${num}`}
+                        className="flex items-center gap-1.5 text-[#0F3D2E] hover:underline font-semibold"
+                      >
+                        <Phone className="w-3.5 h-3.5 text-[#0F3D2E] shrink-0" />
+                        <span>{num.replace(/(\d{5})(\d{6})/, '$1-$2')}</span>
+                      </a>
+                    ))}
+                  </div>
+                ) : member.phone ? (
                   <div className="flex items-center gap-1.5">
                     <Phone className="w-3.5 h-3.5 text-[#78716C] shrink-0" />
                     <span>{member.phone}</span>
                   </div>
-                )}
+                ) : null}
+
                 {member.email && (
                   <div className="flex items-center gap-1.5">
                     <Mail className="w-3.5 h-3.5 text-[#78716C] shrink-0" />
                     <span className="truncate">{member.email}</span>
+                  </div>
+                )}
+
+                {(member.phones?.length || member.whatsapp) && (
+                  <div className="flex flex-wrap items-center gap-1.5 pt-1 font-bn">
+                    {member.phones?.[0] && (
+                      <a
+                        href={`tel:+88${member.phones[0]}`}
+                        className="inline-flex items-center gap-1 px-2.5 py-1 bg-[#FAF8F4] hover:bg-[#F3F0EA] text-[#0F3D2E] border border-[#D6D1C7] rounded-sm text-[11px] font-semibold transition-colors"
+                      >
+                        <Phone className="w-3 h-3 shrink-0" />
+                        <span>{lang === 'bn' ? 'কল করুন' : 'Call'}</span>
+                      </a>
+                    )}
+                    {member.whatsapp && (
+                      <a
+                        href={`https://wa.me/${member.whatsapp}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 px-2.5 py-1 bg-[#15803D] hover:bg-[#166534] text-white rounded-sm text-[11px] font-semibold transition-colors"
+                      >
+                        <MessageCircle className="w-3 h-3 shrink-0" />
+                        <span>{lang === 'bn' ? 'হোয়াটসঅ্যাপ' : 'WhatsApp'}</span>
+                      </a>
+                    )}
                   </div>
                 )}
               </div>

@@ -158,7 +158,7 @@ export const AidRequestSection: React.FC<AidRequestSectionProps> = ({ lang, onTr
                   required
                   value={district}
                   onChange={(e) => setDistrict(e.target.value)}
-                  placeholder={lang === 'bn' ? 'যেমন: কুড়িগ্রাম, উলিপুর' : 'e.g. Kurigram, Ulipur'}
+                  placeholder={lang === 'bn' ? 'যেমন: খুরুশকুল, কক্সবাজার সদর' : "e.g. Khurushkul, Cox's Bazar Sadar"}
                   className="w-full text-xs sm:text-sm bg-[#FAF8F4] border border-[#D6D1C7] rounded-sm px-3 py-2.5 text-[#1A1917] focus:outline-[#0F3D2E]"
                 />
               </div>

@@ -53,6 +53,8 @@ export interface LeadershipMember {
   role: LocalizedString;
   designation: LocalizedString;
   phone?: string;
+  phones?: string[];
+  whatsapp?: string;
   email?: string;
 }
 
@@ -60,8 +62,10 @@ export const EXECUTIVE_LEADERSHIP: LeadershipMember[] = [
   {
     name: { bn: 'জাহাঙ্গীর হোছাইন', en: 'Jahangir Hossain' },
     role: { bn: 'প্রতিষ্ঠাতা সভাপতি ও চেয়ারম্যান', en: 'Founder President & Chairman' },
-    designation: { bn: 'সাবেক উপ-পরিচালক, সমাজসেবা অধিদপ্তর', en: 'Former Deputy Director, Department of Social Services' },
+    designation: { bn: 'প্রতিষ্ঠাতা চেয়ারম্যান ও প্রধান সমন্বয়ক, আশার আলো মানবিক ফাউন্ডেশন', en: 'Founder Chairman & Chief Coordinator, Ashar Alo Humanitarian Foundation' },
     phone: '01870-717294, 01815-959409',
+    phones: ['01870717294', '01815959409'],
+    whatsapp: '8801870717294',
     email: 'president@asharalofoundation.org'
   },
   {
@@ -69,6 +73,7 @@ export const EXECUTIVE_LEADERSHIP: LeadershipMember[] = [
     role: { bn: 'সাধারণ সম্পাদক', en: 'General Secretary' },
     designation: { bn: 'সমাজকল্যাণ গবেষক ও প্রধান ফিল্ড সমন্বয়ক', en: 'Social Worker & Chief Field Coordinator' },
     phone: '+880 1819-345678',
+    phones: ['01819345678'],
     email: 'secretary@asharalofoundation.org'
   },
   {
@@ -95,11 +100,13 @@ export const FOUNDATION_INFO = {
     bn: 'মানবতার তরে, আশার হাত ধরে',
     en: 'In the Service of Humanity, Holding the Hand of Hope'
   },
-  emergencyHotline: '+880 1711-000222',
+  emergencyHotline: '+880 1870-717294',
+  secondaryHotline: '+880 1815-959409',
+  whatsappNumber: '8801870717294',
   officePhone: '+880 2 9884567',
   email: 'contact@asharalofoundation.org',
   address: {
-    bn: 'বাড়ি # ৪২, রোড # ১১, সেক্টর # ৪, উত্তরা, ঢাকা-১২৩০, বাংলাদেশ',
-    en: 'House # 42, Road # 11, Sector # 4, Uttara, Dhaka-1230, Bangladesh'
+    bn: 'খুরুশকুল ইউনিয়ন, কক্সবাজার সদর, কক্সবাজার জেলা, বাংলাদেশ',
+    en: "Khurushkul Union, Cox's Bazar Sadar, Cox's Bazar District, Bangladesh"
   }
 };
